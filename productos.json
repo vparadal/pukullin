@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Alimento Premium Perro Adulto",
+    "brand": "ALASKA",
+    "category": "Perros",
+    "stage": "Adulto",
+    "weight": "15 kg",
+    "shortDescription": "Alimento completo para perros adultos.",
+    "description": "Reemplaza esta descripción por la información real del producto.",
+    "benefits": ["Nutrición completa", "Proteína de calidad", "Formato familiar"],
+    "price": 45990,
+    "oldPrice": 47990,
+    "stock": 8,
+    "featured": true,
+    "image": "assets/images/alaska15kg.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Alimento para Gato Adulto",
+    "brand": "Marca ejemplo",
+    "category": "Gatos",
+    "stage": "Adulto",
+    "weight": "10 kg",
+    "shortDescription": "Nutrición equilibrada para gatos adultos.",
+    "description": "Reemplaza esta descripción por la información real del producto.",
+    "benefits": ["Alta aceptación", "Nutrición equilibrada"],
+    "price": 28990,
+    "oldPrice": null,
+    "stock": 5,
+    "featured": true,
+    "image": "assets/images/alimento-gato-adulto.jpg"
+  }
+]
